@@ -27,7 +27,8 @@
       try {
         if (/[?&]unit=\d+/.test(window.location.search) ||
             /^#detail-/.test(window.location.hash)) {
-          document.documentElement.classList.add("detail-mode");
+          hydrateB64(sheet);
+        document.documentElement.classList.add("detail-mode");
         }
       } catch (err) { /* abaikan */ }
     </script>
@@ -566,7 +567,7 @@
         if (local > 0) {
           var list = [];
           for (var i = 1; i <= local; i++) {
-            list.push("photos/" + p.id + "/" + i + ".webp");
+            list.push("b64:photos-b64/" + p.id + "/" + i + ".txt");
           }
           return list;
         }
@@ -581,6 +582,34 @@
       function photoCount(p) {
         var urls = photoUrls(p);
         return urls.length ? urls.length : Math.max(0, p.f || 0);
+      }
+      // Foto tajem disimpen dadi file teks base64
+      // (photos-b64/<id>/<n>.txt) soale upload repo mung
+      // iso file teks; dimuat njupuk file-e banjur
+      // ditampilke dadi data URI WebP 1000px.
+      var B64_CACHE = {};
+      function imgSrcAttr(url) {
+        if (url.indexOf("b64:") === 0) {
+          return 'src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-b64="' + esc(url.slice(4)) + '"';
+        }
+        return 'src="' + esc(url) + '"';
+      }
+      function hydrateB64(root) {
+        if (!root || !window.fetch) return;
+        Array.prototype.forEach.call(root.querySelectorAll("img[data-b64]"), function (img) {
+          var path = img.getAttribute("data-b64");
+          img.removeAttribute("data-b64");
+          if (!B64_CACHE[path]) {
+            B64_CACHE[path] = fetch(path).then(function (r) {
+              if (!r.ok) throw new Error(r.status);
+              return r.text();
+            }).then(function (t) {
+              return "data:image/webp;base64," + t.replace(/\s+/g, "");
+            });
+          }
+          B64_CACHE[path].then(function (uri) { img.src = uri; })
+            .catch(function () { img.style.display = "none"; });
+        });
       }
 
       function rupiah(priceK) {
@@ -815,7 +844,7 @@
         gridEl.innerHTML = list.map(function (p) {
           var urls = photoUrls(p);
           var thumb = urls.length
-            ? '<img class="plain" src="' + esc(urls[0]) + '" alt="' + esc(title(p)) + '" loading="lazy" decoding="async" />'
+            ? '<img class="plain" ' + imgSrcAttr(urls[0]) + ' alt="' + esc(title(p)) + '" loading="lazy" decoding="async" />'
             : p.f > 0
             ? '<img src="' + spriteSrc(p.id) + '" style="' + spriteStyle(p, 0) + '" alt="' + esc(title(p)) + '" loading="lazy" decoding="async" />'
             : '<span class="placeholder"><span class="initial">' + esc(p.n.charAt(0)) + '</span>' +
@@ -852,6 +881,7 @@
               '</span>' +
             '</a></article></li>';
         }).join("");
+        hydrateB64(gridEl);
         Array.prototype.forEach.call(gridEl.querySelectorAll("a[data-id]"), function (link) {
           link.addEventListener("click", function (e) {
             // Simpen posisi scroll katalog ben bali soko detail
@@ -924,7 +954,7 @@
         for (var i = 0; i < total; i++) {
           if (urls.length) {
             // Foto URL soko file data: gambar biasa siji-siji.
-            imgs += '<span class="slide"><img class="plain" src="' + esc(urls[i]) + '" alt="' +
+            imgs += '<span class="slide"><img class="plain" ' + imgSrcAttr(urls[i]) + ' alt="' +
               esc(title(p)) + " foto " + (i + 1) + " dari " + total + '"' +
               (i === 0 ? "" : ' loading="lazy"') + ' decoding="async" draggable="false" /></span>';
           } else {
