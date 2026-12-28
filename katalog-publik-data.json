@@ -1,0 +1,2249 @@
+{
+ "_format": "Data stok Katalog HP Ready Publik. Katalog maca file iki saben dibukak; ganti isi file iki (ID tetep) ben stok anyar langsung tampil tanpa sync. updated = teks 'Update terakhir ...' tanpa awalan. phones[]: id (unik, tetep kanggo unit sing podo), b=merk, n=nama, s=RAM/internal, p=harga ewu rupiah (NETT+50, mis. 1600 = Rp1.600.000), st=stok unit, f=jumlah foto neng grid sprite assets/p/<id>-g.webp neng katalog (0 = durung ono foto), spec=[RAM/Internal,Layar,Kamera,Baterai,Prosesor,Jaringan,NFC,Warna resmi], kel=kelengkapan. Foto unit anyar: isi photos=[URL foto, ...] (foto pertama dadi cover) utawa img=URL siji foto; nek photos/img ono, iku sing ditampilke ngganteni sprite. URL foto kudu iso dibukak publik (mis. file Drive anyone-with-link: https://drive.google.com/thumbnail?id=<fileId>&sz=w800).",
+ "updated": "28 Desember 2026 08.20 WIB",
+ "phones": [
+  {
+   "id": 121,
+   "b": "Infinix",
+   "n": "Infinix Smart 10 Plus",
+   "s": "8/128",
+   "p": 2000,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 128GB - Bisa Tambah Memory",
+    "6.67\" HD+ IPS LCD 120Hz",
+    "8MP | Depan 8MP",
+    "6000mAh Charging 18W",
+    "Unisoc Tiger T7250 (12 nm)",
+    "4G",
+    "Ya",
+    "Titanium Silver"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book"
+  },
+  {
+   "id": 89,
+   "b": "Infinix",
+   "n": "Infinix Smart 10 Plus",
+   "s": "8/128",
+   "p": 2000,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 128GB - Bisa Tambah Memory",
+    "6.67\" HD+ IPS LCD 120Hz",
+    "8MP | Depan 8MP",
+    "6000mAh Charging 18W",
+    "Unisoc Tiger T7250 (12 nm)",
+    "4G",
+    "Ya",
+    "Ruby Red"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/89/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/89/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/89/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/89/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/89/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/89/6.webp"
+   ]
+  },
+  {
+   "id": 85,
+   "b": "Infinix",
+   "n": "Infinix Smart 20e",
+   "s": "6/128",
+   "p": 2150,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "6GB / 128GB - Bisa Tambah Memory",
+    "6.75\" HD+ IPS LCD 120Hz",
+    "8MP | Depan 5MP",
+    "5000mAh Charging 10W",
+    "Unisoc T7250 (12 nm)",
+    "4G",
+    "Ya",
+    "Night Pulse"
+   ],
+   "kel": "HP, Dus, Charger 10W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/85/7.webp"
+   ]
+  },
+  {
+   "id": 75,
+   "b": "Infinix",
+   "n": "Infinix Hot 50i",
+   "s": "6/128",
+   "p": 1850,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "6GB / 128GB",
+    "6.7\" HD+ IPS LCD 120Hz",
+    "48MP | Depan 8MP",
+    "5000 mAh Charging 18W",
+    "Helio G81",
+    "4G",
+    "Ya",
+    "Titanium Grey"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/75/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/75/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/75/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/75/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/75/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/75/6.webp"
+   ]
+  },
+  {
+   "id": 6,
+   "b": "Infinix",
+   "n": "Infinix Hot 60 Pro",
+   "s": "8/128",
+   "p": 2700,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 128GB",
+    "6.78\" HD+ Amoled 144Hz",
+    "50MP | Depan 13MP",
+    "5160 mAh Charging 45W",
+    "Helio G200 (6 nm)",
+    "4G",
+    "Ya",
+    "Sleek Black"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/6/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/6/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/6/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/6/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/6/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/6/6.webp"
+   ]
+  },
+  {
+   "id": 76,
+   "b": "Infinix",
+   "n": "Infinix Hot 60 Pro",
+   "s": "8/128",
+   "p": 2700,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 128GB",
+    "6.78\" HD+ Amoled 144Hz",
+    "50MP | Depan 13MP",
+    "5160 mAh Charging 45W",
+    "Helio G200 (6 nm)",
+    "4G",
+    "Ya",
+    "Titanium Silver"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/76/8.webp"
+   ]
+  },
+  {
+   "id": 87,
+   "b": "Infinix",
+   "n": "Infinix Hot 60 Pro Plus",
+   "s": "8/256",
+   "p": 2900,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" HD+ Amoled LCD 120Hz",
+    "50MP | Depan 13MP",
+    "5160 mAh Charging 45W",
+    "Mediatex Helio G200 (6 nm)",
+    "4G",
+    "Ya",
+    "Sleek Black, lecet"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/87/8.webp"
+   ]
+  },
+  {
+   "id": 147,
+   "b": "Infinix",
+   "n": "Infinix Hot 60 Pro Plus",
+   "s": "8/256",
+   "p": 2900,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" HD+ Amoled LCD 120Hz",
+    "50MP | Depan 13MP",
+    "5160 mAh Charging 45W",
+    "Mediatex Helio G200 (6 nm)",
+    "4G",
+    "Ya",
+    "Sleek Black, lecet"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book"
+  },
+  {
+   "id": 77,
+   "b": "Infinix",
+   "n": "Infinix Hot 60 Pro Plus",
+   "s": "8/256",
+   "p": 3000,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" HD+ Amoled LCD 120Hz",
+    "50MP | Depan 13MP",
+    "5160 mAh Charging 45W",
+    "Mediatex Helio G200 (6 nm)",
+    "4G",
+    "Ya",
+    "Sleek Black"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/77/8.webp"
+   ]
+  },
+  {
+   "id": 90,
+   "b": "Infinix",
+   "n": "Infinix Hot 60 Pro Plus",
+   "s": "8/256",
+   "p": 3000,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" HD+ Amoled LCD 120Hz",
+    "50MP | Depan 13MP",
+    "5160 mAh Charging 45W",
+    "Mediatex Helio G200 (6 nm)",
+    "4G",
+    "Ya",
+    "Titanium Silver"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/90/8.webp"
+   ]
+  },
+  {
+   "id": 9,
+   "b": "Infinix",
+   "n": "Infinix Note Edge 5G",
+   "s": "8/256",
+   "p": 3550,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ SuperAmoled 120Hz with Corning Gorila Glass 7i",
+    "50MP | Depan 13MP",
+    "6500mAh Charging 45W",
+    "Dimensity 7100 (6 nm)",
+    "Support 5G",
+    "Ya",
+    "Lunar Titanium"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/9/8.webp"
+   ]
+  },
+  {
+   "id": 71,
+   "b": "Infinix",
+   "n": "Infinix Note Edge 5G",
+   "s": "8/256",
+   "p": 3550,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ SuperAmoled 120Hz with Corning Gorila Glass 7i",
+    "50MP | Depan 13MP",
+    "6500mAh Charging 45W",
+    "Dimensity 7100 (6 nm)",
+    "Support 5G",
+    "Ya",
+    "Lunar Titanium"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/71/8.webp"
+   ]
+  },
+  {
+   "id": 124,
+   "b": "Infinix",
+   "n": "Infinix Note 60 Pro 5G",
+   "s": "8/256",
+   "p": 4600,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ Amoled 144Hz",
+    "50MP OIS + 8MP Ultrawide | Depan 13MP",
+    "6500mAh Charging 90W",
+    "Snapdragon 7s Gen 4 (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Deep Ocean Blue, lecet"
+   ],
+   "kel": "HP, Dus, Charger 90W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/124/8.webp"
+   ]
+  },
+  {
+   "id": 103,
+   "b": "Infinix",
+   "n": "Infinix Note 60 Pro 5G",
+   "s": "8/256",
+   "p": 4650,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ Amoled 144Hz",
+    "50MP OIS + 8MP Ultrawide | Depan 13MP",
+    "6500mAh Charging 90W",
+    "Snapdragon 7s Gen 4 (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Deep Ocean Blue"
+   ],
+   "kel": "HP, Dus, Charger 90W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/103/8.webp"
+   ]
+  },
+  {
+   "id": 126,
+   "b": "Tecno",
+   "n": "Tecno Spark Go 2",
+   "s": "4/64",
+   "p": 1550,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 64GB",
+    "6.67\" HD+ IPS LCD 120Hz",
+    "13MP | Depan 8MP",
+    "5000mAh Fast Charging 15W",
+    "Unisoc T7250 (12 nm)",
+    "4G",
+    "Tidak",
+    "Ink Black"
+   ],
+   "kel": "HP, Dus, Charger 15W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/126/7.webp"
+   ]
+  },
+  {
+   "id": 92,
+   "b": "Tecno",
+   "n": "Tecno Pova 7 4G",
+   "s": "8/256",
+   "p": 3050,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" HD+ Amoled 120Hz",
+    "108MP + 2MP (macro) | Depan 8MP",
+    "7000mAh Charging 45W",
+    "Helio G100 Ultimate (6 nm)",
+    "4G",
+    "Ya",
+    "Neon Cyan, lecet"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/92/7.webp"
+   ]
+  },
+  {
+   "id": 10,
+   "b": "Tecno",
+   "n": "Tecno Pova 7 4G",
+   "s": "8/256",
+   "p": 3100,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" HD+ Amoled 120Hz",
+    "108MP + 2MP (macro) | Depan 8MP",
+    "7000mAh Charging 45W",
+    "Helio G100 Ultimate (6 nm)",
+    "4G",
+    "Ya",
+    "Neon Cyan"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/10/7.webp"
+   ]
+  },
+  {
+   "id": 104,
+   "b": "Tecno",
+   "n": "Tecno Camon 40",
+   "s": "8/256",
+   "p": 3050,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ Amoled 120Hz",
+    "50MP OIS + 8MP Ultrawide | Depan 32MP",
+    "5200mAh Charging 45W",
+    "Helio G100 Ultimate (6 nm)",
+    "4G",
+    "Ya",
+    "Galaxy Black"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/104/8.webp"
+   ]
+  },
+  {
+   "id": 11,
+   "b": "Tecno",
+   "n": "Tecno Camon 40 Pro 5G",
+   "s": "8/256",
+   "p": 4000,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ Amoled 144Hz",
+    "50MP OIS + 8MP Ultrawide | Depan 50MP",
+    "5200mAh Charging 45W",
+    "Dimensity 7300 (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Galaxy Black"
+   ],
+   "kel": "Lengkap atau fullset",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/11/8.webp"
+   ]
+  },
+  {
+   "id": 105,
+   "b": "Tecno",
+   "n": "Tecno Camon 50",
+   "s": "8/256",
+   "p": 3850,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB",
+    "6.78\" FHD+ Amoled 144Hz",
+    "50MP OIS + 8MP Ultrawide | Depan 32MP",
+    "6150mAh Charging 45W",
+    "Helio G200 Ultimate (6 nm)",
+    "Support 5G",
+    "Ya",
+    "Nebula Titanium"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book"
+  },
+  {
+   "id": 148,
+   "b": "Tecno",
+   "n": "Tecno Camon 50 Pro 5G",
+   "s": "8/256",
+   "p": 4900,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB",
+    "",
+    "",
+    "",
+    "",
+    "Support 5G",
+    "Ya",
+    "Moonshadow Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 106,
+   "b": "iTel",
+   "n": "iTel A50",
+   "s": "4/64",
+   "p": 1300,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 64GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Tidak",
+    "Misty Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 13,
+   "b": "iTel",
+   "n": "iTel A70",
+   "s": "4/128",
+   "p": 1550,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 128GB",
+    "6.6\" HD+ IPS LCD",
+    "13MP | Depan  8MP",
+    "5000mAh FastCharging 10W",
+    "Unisoc T603 (22 nm)",
+    "4G",
+    "Tidak",
+    "Field Green"
+   ],
+   "kel": "HP, Dus, Charger 10W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/13/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/13/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/13/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/13/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/13/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/13/6.webp"
+   ]
+  },
+  {
+   "id": 14,
+   "b": "iTel",
+   "n": "iTel City 200",
+   "s": "4/128",
+   "p": 1750,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 128GB",
+    "6.78\" HD IPS LCD 120Hz",
+    "50MP | Depan  8MP",
+    "5200mAh Charging 18W",
+    "Unisoc T7250 (12 nm)",
+    "4G",
+    "Ya",
+    "Echo Silver"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/14/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/14/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/14/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/14/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/14/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/14/6.webp"
+   ]
+  },
+  {
+   "id": 93,
+   "b": "iTel",
+   "n": "iTel Super 26 Ultra",
+   "s": "8/128",
+   "p": 2500,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 128GB",
+    "6.8\" HD+ Amoled 144Hz with Corning Gorilaglass 7i",
+    "50MP | Depan 32MP",
+    "6000mAh FastCharging 18W",
+    "Unisoc T7300 (6 nm)",
+    "4G",
+    "Ya",
+    "Blush Pink Gold"
+   ],
+   "kel": "HP, Dus, Charger 10W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/93/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/93/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/93/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/93/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/93/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/93/6.webp"
+   ]
+  },
+  {
+   "id": 15,
+   "b": "iTel",
+   "n": "iTel Super 26 Ultra",
+   "s": "8/256",
+   "p": 2650,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 256GB",
+    "6.8\" HD+ Amoled 144Hz with Corning Gorilaglass 7i",
+    "50MP | Depan 32MP",
+    "6000mAh FastCharging 18W",
+    "Unisoc T7300 (6 nm)",
+    "4G",
+    "Ya",
+    "Blush Pink Gold"
+   ],
+   "kel": "HP, Dus, Charger 10W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/15/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/15/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/15/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/15/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/15/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/15/6.webp"
+   ]
+  },
+  {
+   "id": 127,
+   "b": "Motorola",
+   "n": "Motorola Moto G06 Power",
+   "s": "4/128",
+   "p": 1900,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 128GB",
+    "6.88\" HD+ IPS LCD 120Hz",
+    "50MP | Depan 8MP",
+    "7000mAh Charging 18W",
+    "Helio G81 Ultra (12 nm)",
+    "Support 5G",
+    "Ya",
+    "PANTONE Laurel Oak"
+   ],
+   "kel": "HP, Dus, Charger, Manual book"
+  },
+  {
+   "id": 17,
+   "b": "Motorola",
+   "n": "Motorola Moto G06 Power",
+   "s": "4/128",
+   "p": 1900,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 128GB",
+    "6.88\" HD+ IPS LCD 120Hz",
+    "50MP | Depan 8MP",
+    "7000mAh Charging 18W",
+    "Helio G81 Ultra (12 nm)",
+    "Support 5G",
+    "Ya",
+    "PANTONE Tapestry"
+   ],
+   "kel": "HP, Dus, Charger, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/17/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/17/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/17/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/17/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/17/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/17/6.webp"
+   ]
+  },
+  {
+   "id": 66,
+   "b": "Motorola",
+   "n": "Motorola Moto G06 Power",
+   "s": "4/128",
+   "p": 1900,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 128GB",
+    "6.88\" HD+ IPS LCD 120Hz",
+    "50MP | Depan 8MP",
+    "7000mAh Charging 18W",
+    "Helio G81 Ultra (12 nm)",
+    "Support 5G",
+    "Ya",
+    "PANTONE Tendril"
+   ],
+   "kel": "HP, Dus, Charger, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/66/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/66/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/66/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/66/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/66/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/66/6.webp"
+   ]
+  },
+  {
+   "id": 107,
+   "b": "Oppo",
+   "n": "Oppo A5i",
+   "s": "4/64",
+   "p": 1650,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 64GB",
+    "6.67\" HD+ IPS LCD 90Hz",
+    "8MP | Depan 5MP",
+    "5100mAh Fast Charging 45W",
+    "Snapdragon 6s Gen 1 (12 nm)",
+    "4G",
+    "Tidak",
+    "Nebula Red"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book"
+  },
+  {
+   "id": 22,
+   "b": "Oppo",
+   "n": "Oppo A5i",
+   "s": "4/128",
+   "p": 1800,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 128GB",
+    "6.67\" HD+ IPS LCD 90Hz",
+    "8MP | Depan 5MP",
+    "5100mAh Fast Charging 45W",
+    "Snapdragon 6s Gen 1 (12 nm)",
+    "4G",
+    "Tidak",
+    "Nebula Red"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/22/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/22/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/22/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/22/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/22/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/22/6.webp"
+   ]
+  },
+  {
+   "id": 150,
+   "b": "Oppo",
+   "n": "Oppo A58",
+   "s": "8/128",
+   "p": 2050,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 128GB",
+    "6.72\" FHD+ LCD",
+    "50MP + 2MP | Depan 8MP",
+    "5000mAh Fast Charging 33W",
+    "Helio G85 (12 nm)",
+    "4G",
+    "Ya",
+    "Glowing Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 23,
+   "b": "Oppo",
+   "n": "Oppo A5 Pro 5G",
+   "s": "8/256",
+   "p": 3000,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 256GB",
+    "6.67\" HD IPS LCD 120Hz",
+    "50MP | Depan 8MP",
+    "5800mAh Fast Charging 45W",
+    "Dimensity 6300 (6 nm)",
+    "Support 5G",
+    "Ya",
+    "Mocha Brown, lecet"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/23/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/23/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/23/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/23/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/23/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/23/6.webp"
+   ]
+  },
+  {
+   "id": 63,
+   "b": "Oppo",
+   "n": "Oppo A6 Pro 4G",
+   "s": "8/256",
+   "p": 3200,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 256GB",
+    "6.57\" HD Amoled 120Hz",
+    "50MP | Depan 16MP",
+    "7000mAh Fast Charging 80W",
+    "Helio G100 (6 nm)",
+    "4G",
+    "Ya",
+    "Stellar Blue"
+   ],
+   "kel": "HP, Dus, Charger 67W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/63/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/63/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/63/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/63/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/63/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/63/6.webp"
+   ]
+  },
+  {
+   "id": 28,
+   "b": "Realme",
+   "n": "Realme Note 80",
+   "s": "4/64",
+   "p": 1700,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 64GB",
+    "6.74\" HD+ IPS LCD 90Hz",
+    "8MP | Depan 5MP",
+    "6300mAh Charging 15W",
+    "Unisoc T7250 (12 nm)",
+    "4G",
+    "Tidak",
+    "Storm Black"
+   ],
+   "kel": "HP, Dus, Charger 10W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/28/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/28/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/28/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/28/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/28/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/28/6.webp"
+   ]
+  },
+  {
+   "id": 151,
+   "b": "Oppo",
+   "n": "Oppo A7 Pro 5G",
+   "s": "6/256",
+   "p": 5750,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "6GB / 256GB",
+    "6.57\" FHD+ Amoled 120Hz",
+    "50MP + 2MP | Depan 50MP",
+    "8000mAh Fast Charging 45W",
+    "Dimensity 6360 MAX",
+    "Support 5G",
+    "Ya",
+    "Biru Laut"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 74,
+   "b": "Samsung",
+   "n": "Samsung A06",
+   "s": "4/64",
+   "p": 1550,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 64GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G85 (12 nm)",
+    "4G",
+    "Tidak",
+    "Light Blue"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/74/7.webp"
+   ]
+  },
+  {
+   "id": 129,
+   "b": "Samsung",
+   "n": "Samsung A06",
+   "s": "4/64",
+   "p": 1550,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 64GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G85 (12 nm)",
+    "4G",
+    "Tidak",
+    "Light Blue"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 130,
+   "b": "Samsung",
+   "n": "Samsung A06",
+   "s": "4/128",
+   "p": 1750,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 128GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Tidak",
+    "Light Green"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 31,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "4/64",
+   "p": 1700,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 64GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/31/7.webp"
+   ]
+  },
+  {
+   "id": 65,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "4/64",
+   "p": 1700,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 64GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/65/7.webp"
+   ]
+  },
+  {
+   "id": 131,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "4/64",
+   "p": 1700,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 64GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 132,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "4/64",
+   "p": 1700,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 64GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Light Violet"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 79,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "6/128",
+   "p": 2200,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "6GB / 128GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/79/7.webp"
+   ]
+  },
+  {
+   "id": 133,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "6/128",
+   "p": 2200,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "6GB / 128GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 134,
+   "b": "Samsung",
+   "n": "Samsung A07",
+   "s": "6/128",
+   "p": 2200,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "6GB / 128GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "5000mAh Charging 25W",
+    "Helio G99 (6 nm)",
+    "4G",
+    "Tidak",
+    "Light Violet"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 32,
+   "b": "Samsung",
+   "n": "Samsung A07 5G",
+   "s": "6/128",
+   "p": 2750,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "6GB / 128GB",
+    "6.7\" HD+ PLS LCD 90Hz",
+    "50MP | Depan 8MP",
+    "6000mAh Charging 25W",
+    "Dimensity 6300 (6 nm)",
+    "Support 5G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/32/7.webp"
+   ]
+  },
+  {
+   "id": 135,
+   "b": "Samsung",
+   "n": "Samsung A15 4G",
+   "s": "8/128",
+   "p": 2300,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 128GB",
+    "6.5” HD+ SuperAmoled 90Hz",
+    "50MP + 5MP Ultrawide + 2MP Macro | Depan 13MP",
+    "5000mAh FastCharging 25W",
+    "Dimensity 6100+ (6 nm)",
+    "4G",
+    "Ya",
+    "Blue Black, lecet"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 101,
+   "b": "Samsung",
+   "n": "Samsung A17 5G",
+   "s": "8/256",
+   "p": 3700,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB - Bisa tambah MicroSD",
+    "6.7\" FHD+ Super AMOLED 90Hz",
+    "50MP OIS + 5MP + 2MP | Depan 13MP",
+    "5000mAh Fast Charging 25W",
+    "Exynos 1330 (5 nm)",
+    "Support 5G",
+    "Ya",
+    "Gray"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book"
+  },
+  {
+   "id": 38,
+   "b": "Samsung",
+   "n": "Samsung A26 5G",
+   "s": "8/256",
+   "p": 3650,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 256GB",
+    "6.7\" FHD+ SuperAmoled 120Hz with Corning Gorila Glass Victus+",
+    "50MP + 8MP + 2MP | Depan 13MP",
+    "5000mAh FastCharging 25W",
+    "Exynos 1380 (5 nm)",
+    "Support 5G",
+    "Ya",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/38/7.webp"
+   ]
+  },
+  {
+   "id": 137,
+   "b": "Samsung",
+   "n": "Samsung A36 5G",
+   "s": "8/256",
+   "p": 4200,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.7\" FHD+ SuperAmoled 120Hz with Corning Gorila Glass Victus+",
+    "50MP + 8MP + 5MP | Depan 12MP",
+    "5000mAh Charging 25W",
+    "Snapdragon 6 Gen3 (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Awesome White"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/137/8.webp"
+   ]
+  },
+  {
+   "id": 86,
+   "b": "Samsung",
+   "n": "Samsung S23 FE",
+   "s": "8/128",
+   "p": 4800,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 128GB",
+    "6.4\" FHD+ Dinamic Amoled 120Hz with Corning Gorila Glass 5",
+    "50MP OIS + 12MP(ultrawide) + 8MP(telephoto) | Depan 10MP with gyro-EIS",
+    "4500mAh FastCharging 25W",
+    "Exynos 2200 (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Mint, baterai gantian"
+   ],
+   "kel": "HP, Dus, Charger 25W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/86/7.webp"
+   ]
+  },
+  {
+   "id": 138,
+   "b": "Vivo",
+   "n": "Vivo Y19S",
+   "s": "4/128",
+   "p": 1800,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 128GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Tidak",
+    "Glossy Black"
+   ],
+   "kel": "",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/138/7.webp"
+   ]
+  },
+  {
+   "id": 96,
+   "b": "Vivo",
+   "n": "Vivo Y19S Pro",
+   "s": "4/64",
+   "p": 1750,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 64GB",
+    "6.68\" HD+ IPS LCD 90Hz",
+    "50MP | Depan 5MP",
+    "6000mAh Charging 44W",
+    "Unisoc T612 (12 nm)",
+    "4G",
+    "Tidak",
+    "Hitam Berkilau"
+   ],
+   "kel": "HP, Dus, Charger 44W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/96/7.webp"
+   ]
+  },
+  {
+   "id": 118,
+   "b": "Vivo",
+   "n": "Vivo Y19S Pro",
+   "s": "4/64",
+   "p": 1750,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 64GB",
+    "6.68\" HD+ IPS LCD 90Hz",
+    "50MP | Depan 5MP",
+    "6000mAh Charging 44W",
+    "Unisoc T612 (12 nm)",
+    "4G",
+    "Tidak",
+    "Perak Mutiara"
+   ],
+   "kel": "HP, Dus, Charger 44W, Manual book"
+  },
+  {
+   "id": 139,
+   "b": "Vivo",
+   "n": "Vivo Y19S Pro",
+   "s": "4/128",
+   "p": 1900,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 128GB",
+    "6.68\" HD+ IPS LCD 90Hz",
+    "50MP | Depan 5MP",
+    "6000mAh Charging 44W",
+    "Unisoc T612 (12 nm)",
+    "4G",
+    "Tidak",
+    "Pearl Silver"
+   ],
+   "kel": "HP, Dus, Charger 44W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/139/7.webp"
+   ]
+  },
+  {
+   "id": 110,
+   "b": "Vivo",
+   "n": "Vivo Y29",
+   "s": "8/256",
+   "p": 2800,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Ya",
+    "Cokelat Cendana"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 43,
+   "b": "iQoo",
+   "n": "iQoo Z11x",
+   "s": "8/256",
+   "p": 4800,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 256GB",
+    "6.76\" FHD+ IPS LCD 120Hz",
+    "50MP(Sony IMX852) + 2MP(wide-angel) | Depan 32MP",
+    "7200mAh Charging 44W",
+    "Dimensity 7400 Turbo (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Titan Black"
+   ],
+   "kel": "HP, Dus, Charger 44W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/43/7.webp"
+   ]
+  },
+  {
+   "id": 44,
+   "b": "iQoo",
+   "n": "iQoo Z10r",
+   "s": "12/256",
+   "p": 4550,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "12GB / 256GB",
+    "6.77\" FHD+ Amoled 120Hz",
+    "50MP(Sony IMX882) + 8MP(wide-angel) | Depan 32MP",
+    "6500mAh Charging 90W",
+    "Dimensity 7360 Turbo (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Elegant Black"
+   ],
+   "kel": "HP, Dus, Charger 90W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/44/7.webp"
+   ]
+  },
+  {
+   "id": 45,
+   "b": "iQoo",
+   "n": "iQoo 11 5G",
+   "s": "16/256",
+   "p": 5600,
+   "st": 1,
+   "f": 12,
+   "spec": [
+    "16GB / 256GB",
+    "6.78\" LTPO Amoled 144Hz with Gorilla Glass Victus",
+    "50MP Main Camera with OIS + 13MP Telephoto + 8MP Ultrawide| Depan 16MP",
+    "5000mAh Charging 120W",
+    "Snapdragon 8 Gen (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Legend"
+   ],
+   "kel": "HP, Dus, Charger 120W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/8.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/9.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/10.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/11.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/45/12.webp"
+   ]
+  },
+  {
+   "id": 140,
+   "b": "Redmi",
+   "n": "Redmi A2",
+   "s": "3/64",
+   "p": 1000,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "3GB / 64GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 141,
+   "b": "Redmi",
+   "n": "Redmi A2",
+   "s": "3/64",
+   "p": 1000,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "3GB / 64GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 142,
+   "b": "Redmi",
+   "n": "Redmi A3",
+   "s": "4/128",
+   "p": 1500,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "4GB / 128GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Tidak",
+    "Star Blue"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 46,
+   "b": "Redmi",
+   "n": "Redmi A5",
+   "s": "4/128",
+   "p": 1650,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 128GB",
+    "6.88\" HD+ IPS LCD 120Hz",
+    "32MP | Depan 8MP",
+    "5200mAh Charging 18W",
+    "Unisoc T7250 (12 nm)",
+    "4G",
+    "Tidak",
+    "Midnight Black"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/46/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/46/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/46/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/46/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/46/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/46/6.webp"
+   ]
+  },
+  {
+   "id": 80,
+   "b": "Redmi",
+   "n": "Redmi 13C",
+   "s": "8/256",
+   "p": 2000,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 256GB",
+    "6.74\" HD+ IPS LCD 90Hz",
+    "50MP + 2MP | Depan 8MP",
+    "5000mAh Charging 18W",
+    "Mediatex Helio G85 (12 nm)",
+    "4G",
+    "Ya",
+    "Midnight Black"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/80/7.webp"
+   ]
+  },
+  {
+   "id": 48,
+   "b": "Redmi",
+   "n": "Redmi 14C",
+   "s": "6/128",
+   "p": 1850,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "6GB / 128GB",
+    "6.88\" HD+ IPS LCD 120Hz",
+    "50MP + 50MP | Depan 13MP",
+    "5160mAh Charging 18W",
+    "Mediatex Helio G81 Ultra (12 nm)",
+    "4G",
+    "Ya",
+    "Midnight Black"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/48/7.webp"
+   ]
+  },
+  {
+   "id": 97,
+   "b": "Redmi",
+   "n": "Redmi 14C",
+   "s": "6/128",
+   "p": 1850,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "6GB / 128GB",
+    "6.88\" HD+ IPS LCD 120Hz",
+    "50MP + 50MP | Depan 13MP",
+    "5160mAh Charging 18W",
+    "Mediatex Helio G81 Ultra (12 nm)",
+    "4G",
+    "Ya",
+    "Midnight Black"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/97/7.webp"
+   ]
+  },
+  {
+   "id": 50,
+   "b": "Redmi",
+   "n": "Redmi 13",
+   "s": "8/128",
+   "p": 2100,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 128GB",
+    "6.79\" HD+ IPS LCD 90Hz",
+    "108MP + 2MP | Depan 13MP",
+    "5030mAh Charging 33W",
+    "Helio G91 Ultra (12 nm)",
+    "4G",
+    "Ya",
+    "Midnight Black"
+   ],
+   "kel": "HP, Dus, Charger 33W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/50/7.webp"
+   ]
+  },
+  {
+   "id": 81,
+   "b": "Redmi",
+   "n": "Redmi 13",
+   "s": "8/256",
+   "p": 2250,
+   "st": 1,
+   "f": 11,
+   "spec": [
+    "8GB / 256GB",
+    "6.79\" HD+ IPS LCD 90Hz",
+    "108MP + 2MP | Depan 13MP",
+    "5030mAh Charging 33W",
+    "Helio G91 Ultra (12 nm)",
+    "4G",
+    "Ya",
+    "Midnight Black"
+   ],
+   "kel": "HP, Dus, Charger 33W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/8.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/9.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/10.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/81/11.webp"
+   ]
+  },
+  {
+   "id": 119,
+   "b": "Redmi",
+   "n": "Redmi 15",
+   "s": "8/256",
+   "p": 2650,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Ya",
+    "Midnight Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 149,
+   "b": "Redmi",
+   "n": "Redmi Note 11",
+   "s": "6/128",
+   "p": 1850,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "6GB / 128GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Ya",
+    "Graphite Gray"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 111,
+   "b": "Redmi",
+   "n": "Redmi Note 13 Pro 5G",
+   "s": "8/256",
+   "p": 3500,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "8GB / 256GB",
+    "",
+    "",
+    "",
+    "",
+    "Support 5G",
+    "Ya",
+    "Ocean Teal"
+   ],
+   "kel": "",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/111/7.webp"
+   ]
+  },
+  {
+   "id": 112,
+   "b": "Redmi",
+   "n": "Redmi Note 14 4G",
+   "s": "8/128",
+   "p": 2700,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 128GB",
+    "6.67\" HD+ Amoled 120Hz with Corning Gorila Glass 5",
+    "108MP OIS + 2MP Macro | Depan 20MP",
+    "5500mAh Charging 33W",
+    "Helio G99 Ultra (6 nm)",
+    "4G",
+    "Ya",
+    "Mist Purple"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/112/8.webp"
+   ]
+  },
+  {
+   "id": 113,
+   "b": "Redmi",
+   "n": "Redmi Note 14 4G",
+   "s": "8/128",
+   "p": 2700,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 128GB",
+    "6.67\" HD+ Amoled 120Hz with Corning Gorila Glass 5",
+    "108MP OIS + 2MP Macro | Depan 20MP",
+    "5500mAh Charging 33W",
+    "Helio G99 Ultra (6 nm)",
+    "4G",
+    "Ya",
+    "Mist Purple"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/113/8.webp"
+   ]
+  },
+  {
+   "id": 114,
+   "b": "Redmi",
+   "n": "Redmi Note 14 Pro Plus 5G",
+   "s": "8/256",
+   "p": 4350,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "",
+    "",
+    "",
+    "",
+    "Support 5G",
+    "Ya",
+    "Midnight Black · 45wat"
+   ],
+   "kel": "",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/114/8.webp"
+   ]
+  },
+  {
+   "id": 53,
+   "b": "Redmi",
+   "n": "Redmi Note 15 4G",
+   "s": "8/128",
+   "p": 3050,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 128GB",
+    "6.77\" FHD+ Amoled 120Hz",
+    "108MP | Depan 20MP",
+    "6000mAh Charging 33W",
+    "Helio G100 Ultra (6 nm)",
+    "4G",
+    "Ya",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 33W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/53/8.webp"
+   ]
+  },
+  {
+   "id": 115,
+   "b": "Redmi",
+   "n": "Redmi Note 15 5G",
+   "s": "8/256",
+   "p": 3850,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.77\" FHD+ Amoled 120Hz",
+    "108MP + 8MP | Depan 16MP",
+    "5520mAh Charging 45W",
+    "Snapdragon 6 Gen 3 (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Glacier Blue"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/115/8.webp"
+   ]
+  },
+  {
+   "id": 70,
+   "b": "Poco",
+   "n": "Poco C81 Pro",
+   "s": "4/128",
+   "p": 1800,
+   "st": 1,
+   "f": 7,
+   "spec": [
+    "4GB / 128GB",
+    "6.9\" HD+ IPS LCD 120Hz",
+    "13MP | Depan 8MP",
+    "6000mAh Charging 15W",
+    "Unisoc T250 (12 nm)",
+    "4G",
+    "Tidak",
+    "Black"
+   ],
+   "kel": "HP, Dus, Charger 18W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/70/7.webp"
+   ]
+  },
+  {
+   "id": 144,
+   "b": "Poco",
+   "n": "Poco C65",
+   "s": "6/128",
+   "p": 1800,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "6GB / 128GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Ya",
+    "Purple"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 146,
+   "b": "Poco",
+   "n": "Poco C75",
+   "s": "8/256",
+   "p": 2050,
+   "st": 1,
+   "f": 0,
+   "spec": [
+    "8GB / 256GB",
+    "",
+    "",
+    "",
+    "",
+    "4G",
+    "Ya",
+    "Black"
+   ],
+   "kel": ""
+  },
+  {
+   "id": 116,
+   "b": "Poco",
+   "n": "Poco M7",
+   "s": "8/256",
+   "p": 2600,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.9\" HD+ IPS LCD 144Hz",
+    "50MP | Depan 8MP",
+    "7000mAh Charging 33W",
+    "Snapdragon 685 (6 nm)",
+    "4G",
+    "Ya",
+    "Blue"
+   ],
+   "kel": "HP, Dus, Charger 33W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/116/8.webp"
+   ]
+  },
+  {
+   "id": 58,
+   "b": "Poco",
+   "n": "Poco M7 Pro 5G",
+   "s": "8/256",
+   "p": 3250,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "8GB / 256GB",
+    "6.67\" HD+ Amoled 120Hz with Corning Gorilla Glass 5",
+    "50MP | Depan 20MP",
+    "5110mAh Charging 45W",
+    "Dimensity 7025 (6 nm)",
+    "Support 5G",
+    "Ya",
+    "Silver"
+   ],
+   "kel": "HP, Dus, Charger 44W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/58/8.webp"
+   ]
+  },
+  {
+   "id": 59,
+   "b": "Poco",
+   "n": "Poco X7 5G",
+   "s": "12/512",
+   "p": 4250,
+   "st": 1,
+   "f": 8,
+   "spec": [
+    "12GB / 512GB",
+    "6.67\" HD+ Amoled 120Hz with Corning Gorila Glass Victus 2",
+    "50MP OIS + 8MP Ultrawide + 2MP Macro | Depan 20MP",
+    "5110mAh Charging 45W",
+    "Dimensity 7300 Ultra (4 nm)",
+    "Support 5G",
+    "Ya",
+    "Silver"
+   ],
+   "kel": "HP, Dus, Charger 45W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/6.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/7.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/59/8.webp"
+   ]
+  },
+  {
+   "id": 61,
+   "b": "ZTE",
+   "n": "ZTE Blade A35",
+   "s": "4/64",
+   "p": 1350,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "4GB / 64GB",
+    "6.75\" HD+ IPS LCD 90Hz",
+    "8MP | Depan 2MP",
+    "5000mAh FastCharging 10W",
+    "Unisoc SC9863A1 (22 nm)",
+    "4G",
+    "Tidak",
+    "Starry Black"
+   ],
+   "kel": "HP, Dus, Charger 10W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/61/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/61/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/61/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/61/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/61/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/61/6.webp"
+   ]
+  },
+  {
+   "id": 102,
+   "b": "ZTE",
+   "n": "ZTE Nubia Neo 3 5G",
+   "s": "8/256",
+   "p": 2650,
+   "st": 1,
+   "f": 6,
+   "spec": [
+    "8GB / 256GB",
+    "6.8\" FHD+ IPS LCD 120Hz",
+    "50MP | Depan 16MP",
+    "6000mAh FastCharging 33W",
+    "Unisoc T8300 (6 nm)",
+    "Support 5G",
+    "Ya",
+    "Titanium Gold"
+   ],
+   "kel": "HP, Dus, Charger 33W, Manual book",
+   "photos": [
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/102/1.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/102/2.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/102/3.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/102/4.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/102/5.webp",
+    "https://faaa3108.github.io/Katalog-HP-Stock-Ready/photos/102/6.webp"
+   ]
+  }
+ ]
+}

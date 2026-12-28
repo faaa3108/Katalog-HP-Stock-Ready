@@ -1,0 +1,597 @@
+[
+ {
+  "id": 121,
+  "name": "Infinix Smart 10 Plus 8/128",
+  "color": "Titanium Silver",
+  "folder": "Infinix Smart 10 Plus 8/128 Silver",
+  "photos": 0
+ },
+ {
+  "id": 89,
+  "name": "Infinix Smart 10 Plus 8/128",
+  "color": "Ruby Red",
+  "folder": "Infinix Smart 10 Plus 8/128 Pink",
+  "photos": 6
+ },
+ {
+  "id": 85,
+  "name": "Infinix Smart 20e 6/128",
+  "color": "Night Pulse",
+  "folder": "Infinix Smart 20e 6/128 Black",
+  "photos": 7
+ },
+ {
+  "id": 75,
+  "name": "Infinix Hot 50i 6/128",
+  "color": "Titanium Grey",
+  "folder": "Infinix Hot 50i 6/128 Silver",
+  "photos": 6
+ },
+ {
+  "id": 6,
+  "name": "Infinix Hot 60 Pro 8/128",
+  "color": "Sleek Black",
+  "folder": "Infinix Hot 60 Pro 8/128 Black",
+  "photos": 6
+ },
+ {
+  "id": 76,
+  "name": "Infinix Hot 60 Pro 8/128",
+  "color": "Titanium Silver",
+  "folder": "Infinix Hot 60 Pro 8/128 Silver",
+  "photos": 8
+ },
+ {
+  "id": 87,
+  "name": "Infinix Hot 60 Pro Plus 8/256",
+  "color": "Sleek Black, lecet",
+  "folder": "Infinix Hot 60 Pro Plus 8/256 Black Lecet",
+  "photos": 8
+ },
+ {
+  "id": 147,
+  "name": "Infinix Hot 60 Pro Plus 8/256",
+  "color": "Sleek Black, lecet",
+  "folder": "Infinix Hot 60 Pro Plus 8/256 Black Lecet (2)",
+  "photos": 0
+ },
+ {
+  "id": 77,
+  "name": "Infinix Hot 60 Pro Plus 8/256",
+  "color": "Sleek Black",
+  "folder": "Infinix Hot 60 Pro Plus 8/256 Black",
+  "photos": 8
+ },
+ {
+  "id": 90,
+  "name": "Infinix Hot 60 Pro Plus 8/256",
+  "color": "Titanium Silver",
+  "folder": "Infinix Hot 60 Pro Plus 8/256 Silver",
+  "photos": 8
+ },
+ {
+  "id": 9,
+  "name": "Infinix Note Edge 5G 8/256",
+  "color": "Lunar Titanium",
+  "folder": "Infinix Note Edge 5G 8/256 Silver (1)",
+  "photos": 8
+ },
+ {
+  "id": 71,
+  "name": "Infinix Note Edge 5G 8/256",
+  "color": "Lunar Titanium",
+  "folder": "Infinix Note Edge 5G 8/256 Silver (2)",
+  "photos": 8
+ },
+ {
+  "id": 124,
+  "name": "Infinix Note 60 Pro 5G 8/256",
+  "color": "Deep Ocean Blue, lecet",
+  "folder": "Infinix Note 60 Pro 8/256 Blue Lecet",
+  "photos": 8
+ },
+ {
+  "id": 103,
+  "name": "Infinix Note 60 Pro 5G 8/256",
+  "color": "Deep Ocean Blue",
+  "folder": "Infinix Note 60 Pro 5G 8/256 Blue",
+  "photos": 8
+ },
+ {
+  "id": 126,
+  "name": "Tecno Spark Go 2 4/64",
+  "color": "Ink Black",
+  "folder": "Tecno Spark Go 2 4/64 Black",
+  "photos": 7
+ },
+ {
+  "id": 92,
+  "name": "Tecno Pova 7 4G 8/256",
+  "color": "Neon Cyan, lecet",
+  "folder": "Tecno Pova 7 8/256 Hijau Mint Lecet",
+  "photos": 7
+ },
+ {
+  "id": 10,
+  "name": "Tecno Pova 7 4G 8/256",
+  "color": "Neon Cyan",
+  "folder": "Tecno Pova 7 8/256 Hijau Mint",
+  "photos": 7
+ },
+ {
+  "id": 104,
+  "name": "Tecno Camon 40 8/256",
+  "color": "Galaxy Black",
+  "folder": "Tecno Camon 40 8/256 Black",
+  "photos": 8
+ },
+ {
+  "id": 11,
+  "name": "Tecno Camon 40 Pro 5G 8/256",
+  "color": "Galaxy Black",
+  "folder": "Tecno Camon 40 Pro 5G 8/256 Black",
+  "photos": 8
+ },
+ {
+  "id": 105,
+  "name": "Tecno Camon 50 8/256",
+  "color": "Nebula Titanium",
+  "folder": "Tecno Camon 50 8/256 Silver",
+  "photos": 0
+ },
+ {
+  "id": 148,
+  "name": "Tecno Camon 50 Pro 5G 8/256",
+  "color": "Moonshadow Black",
+  "folder": "Tecno Camon 50 Pro 5G 8/256 Black",
+  "photos": 0
+ },
+ {
+  "id": 106,
+  "name": "iTel A50 4/64",
+  "color": "Misty Black",
+  "folder": "iTel A50 4/64 Black",
+  "photos": 0
+ },
+ {
+  "id": 13,
+  "name": "iTel A70 4/128",
+  "color": "Field Green",
+  "folder": "iTel A70 4/128 Green",
+  "photos": 6
+ },
+ {
+  "id": 14,
+  "name": "iTel City 200 4/128",
+  "color": "Echo Silver",
+  "folder": "iTel City 200 4/128 Silver",
+  "photos": 6
+ },
+ {
+  "id": 93,
+  "name": "iTel Super 26 Ultra 8/128",
+  "color": "Blush Pink Gold",
+  "folder": "iTel Super 26 Ultra 8/128 Gold",
+  "photos": 6
+ },
+ {
+  "id": 15,
+  "name": "iTel Super 26 Ultra 8/256",
+  "color": "Blush Pink Gold",
+  "folder": "iTel Super 26 Ultra 8/256 Gold",
+  "photos": 6
+ },
+ {
+  "id": 127,
+  "name": "Motorola Moto G06 Power 4/128",
+  "color": "PANTONE Laurel Oak",
+  "folder": "Motorola Moto G06 Power 4/128 Abu",
+  "photos": 0
+ },
+ {
+  "id": 17,
+  "name": "Motorola Moto G06 Power 4/128",
+  "color": "PANTONE Tapestry",
+  "folder": "Motorola Moto G06 Power 4/128 Blue",
+  "photos": 6
+ },
+ {
+  "id": 66,
+  "name": "Motorola Moto G06 Power 4/128",
+  "color": "PANTONE Tendril",
+  "folder": "Motorola Moto G06 Power 4/128 Green",
+  "photos": 6
+ },
+ {
+  "id": 107,
+  "name": "Oppo A5i 4/64",
+  "color": "Nebula Red",
+  "folder": "Oppo A5i 4/64 Red",
+  "photos": 0
+ },
+ {
+  "id": 22,
+  "name": "Oppo A5i 4/128",
+  "color": "Nebula Red",
+  "folder": "Oppo A5i 4/128 Red",
+  "photos": 6
+ },
+ {
+  "id": 150,
+  "name": "Oppo A58 8/128",
+  "color": "Glowing Black",
+  "folder": "Oppo A58 8/128 Black",
+  "photos": 0
+ },
+ {
+  "id": 23,
+  "name": "Oppo A5 Pro 5G 8/256",
+  "color": "Mocha Brown, lecet",
+  "folder": "Oppo A5 Pro 5G 8/256 Coklat Lecet",
+  "photos": 6
+ },
+ {
+  "id": 63,
+  "name": "Oppo A6 Pro 4G 8/256",
+  "color": "Stellar Blue",
+  "folder": "Oppo A6 Pro 8/256 Biru Tua",
+  "photos": 6
+ },
+ {
+  "id": 28,
+  "name": "Realme Note 80 4/64",
+  "color": "Storm Black",
+  "folder": "Realme Note 80 4/64 Black",
+  "photos": 6
+ },
+ {
+  "id": 151,
+  "name": "Oppo A7 Pro 5G 6/256",
+  "color": "Biru Laut",
+  "folder": "Oppo A7 Pro 5G 6/256 Blue",
+  "photos": 0
+ },
+ {
+  "id": 74,
+  "name": "Samsung A06 4/64",
+  "color": "Light Blue",
+  "folder": "Samsung A06 4/64 White",
+  "photos": 7
+ },
+ {
+  "id": 129,
+  "name": "Samsung A06 4/64",
+  "color": "Light Blue",
+  "folder": "Samsung A06 4/64 White (2)",
+  "photos": 0
+ },
+ {
+  "id": 130,
+  "name": "Samsung A06 4/128",
+  "color": "Light Green",
+  "folder": "Samsung A06 4/128 Green",
+  "photos": 0
+ },
+ {
+  "id": 31,
+  "name": "Samsung A07 4/64",
+  "color": "Black",
+  "folder": "Samsung A07 4/64 Black (1)",
+  "photos": 7
+ },
+ {
+  "id": 65,
+  "name": "Samsung A07 4/64",
+  "color": "Black",
+  "folder": "Samsung A07 4/64 Black (2)",
+  "photos": 7
+ },
+ {
+  "id": 131,
+  "name": "Samsung A07 4/64",
+  "color": "Black",
+  "folder": "Samsung A07 4/64 Black (3)",
+  "photos": 0
+ },
+ {
+  "id": 132,
+  "name": "Samsung A07 4/64",
+  "color": "Light Violet",
+  "folder": "Samsung A07 4/64 Violet",
+  "photos": 0
+ },
+ {
+  "id": 79,
+  "name": "Samsung A07 6/128",
+  "color": "Black",
+  "folder": "Samsung A07 6/128 Black",
+  "photos": 7
+ },
+ {
+  "id": 133,
+  "name": "Samsung A07 6/128",
+  "color": "Black",
+  "folder": "Samsung A07 6/128 Black (2)",
+  "photos": 0
+ },
+ {
+  "id": 134,
+  "name": "Samsung A07 6/128",
+  "color": "Light Violet",
+  "folder": "Samsung A07 6/128 Violet",
+  "photos": 0
+ },
+ {
+  "id": 32,
+  "name": "Samsung A07 5G 6/128",
+  "color": "Black",
+  "folder": "Samsung A07 5G 6/128 Black",
+  "photos": 7
+ },
+ {
+  "id": 135,
+  "name": "Samsung A15 4G 8/128",
+  "color": "Blue Black, lecet",
+  "folder": "Samsung A15 4G 8/128 Black Lecet",
+  "photos": 0
+ },
+ {
+  "id": 101,
+  "name": "Samsung A17 5G 8/256",
+  "color": "Gray",
+  "folder": "Samsung A17 5G 8/256 Silver",
+  "photos": 0
+ },
+ {
+  "id": 38,
+  "name": "Samsung A26 5G 8/256",
+  "color": "Black",
+  "folder": "Samsung A26 5G 8/256 Black (1)",
+  "photos": 7
+ },
+ {
+  "id": 137,
+  "name": "Samsung A36 5G 8/256",
+  "color": "Awesome White",
+  "folder": "Samsung A36 5G 8/256 White",
+  "photos": 8
+ },
+ {
+  "id": 86,
+  "name": "Samsung S23 FE 8/128",
+  "color": "Mint, baterai gantian",
+  "folder": "Samsung S23 FE 8/128 Green",
+  "photos": 7
+ },
+ {
+  "id": 138,
+  "name": "Vivo Y19S 4/128",
+  "color": "Glossy Black",
+  "folder": "Vivo Y19S 4/128 Black",
+  "photos": 7
+ },
+ {
+  "id": 96,
+  "name": "Vivo Y19S Pro 4/64",
+  "color": "Hitam Berkilau",
+  "folder": "Vivo Y19S Pro 4/64 Black",
+  "photos": 7
+ },
+ {
+  "id": 118,
+  "name": "Vivo Y19S Pro 4/64",
+  "color": "Perak Mutiara",
+  "folder": "Vivo Y19S Pro 4/64 White",
+  "photos": 0
+ },
+ {
+  "id": 139,
+  "name": "Vivo Y19S Pro 4/128",
+  "color": "Pearl Silver",
+  "folder": "Vivo Y19S Pro 4/128 Silver",
+  "photos": 7
+ },
+ {
+  "id": 110,
+  "name": "Vivo Y29 8/256",
+  "color": "Cokelat Cendana",
+  "folder": "Vivo Y29 8/256 Brown",
+  "photos": 0
+ },
+ {
+  "id": 43,
+  "name": "iQoo Z11x 8/256",
+  "color": "Titan Black",
+  "folder": "iQoo Z11x 8/256 Black",
+  "photos": 7
+ },
+ {
+  "id": 44,
+  "name": "iQoo Z10r 12/256",
+  "color": "Elegant Black",
+  "folder": "iQoo Z10r 12/256 Black",
+  "photos": 7
+ },
+ {
+  "id": 45,
+  "name": "iQoo 11 5G 16/256",
+  "color": "Legend",
+  "folder": "iQoo 11 5G 16/256 White",
+  "photos": 12
+ },
+ {
+  "id": 140,
+  "name": "Redmi A2 3/64",
+  "color": "Black",
+  "folder": "Redmi A2 3/64 Black (1)",
+  "photos": 0
+ },
+ {
+  "id": 141,
+  "name": "Redmi A2 3/64",
+  "color": "Black",
+  "folder": "Redmi A2 3/64 Black (2)",
+  "photos": 0
+ },
+ {
+  "id": 142,
+  "name": "Redmi A3 4/128",
+  "color": "Star Blue",
+  "folder": "Redmi A3 4/128 Blue",
+  "photos": 0
+ },
+ {
+  "id": 46,
+  "name": "Redmi A5 4/128",
+  "color": "Midnight Black",
+  "folder": "Redmi A5 4/128 Black",
+  "photos": 6
+ },
+ {
+  "id": 80,
+  "name": "Redmi 13C 8/256",
+  "color": "Midnight Black",
+  "folder": "Redmi 13C 8/256 Black",
+  "photos": 7
+ },
+ {
+  "id": 48,
+  "name": "Redmi 14C 6/128",
+  "color": "Midnight Black",
+  "folder": "Redmi 14C 6/128 Black",
+  "photos": 7
+ },
+ {
+  "id": 97,
+  "name": "Redmi 14C 6/128",
+  "color": "Midnight Black",
+  "folder": "Redmi 14C 6/128 Black (2)",
+  "photos": 7
+ },
+ {
+  "id": 50,
+  "name": "Redmi 13 8/128",
+  "color": "Midnight Black",
+  "folder": "Redmi 13 8/128 Black",
+  "photos": 7
+ },
+ {
+  "id": 81,
+  "name": "Redmi 13 8/256",
+  "color": "Midnight Black",
+  "folder": "Redmi 13 8/256 Black",
+  "photos": 11
+ },
+ {
+  "id": 119,
+  "name": "Redmi 15 8/256",
+  "color": "Midnight Black",
+  "folder": "Redmi 15 8/256 Black",
+  "photos": 0
+ },
+ {
+  "id": 149,
+  "name": "Redmi Note 11 6/128",
+  "color": "Graphite Gray",
+  "folder": "Redmi Note 11 6/128 Black",
+  "photos": 0
+ },
+ {
+  "id": 111,
+  "name": "Redmi Note 13 Pro 5G 8/256",
+  "color": "Ocean Teal",
+  "folder": "Redmi Note 13 Pro 5G 8/256 Green",
+  "photos": 7
+ },
+ {
+  "id": 112,
+  "name": "Redmi Note 14 4G 8/128",
+  "color": "Mist Purple",
+  "folder": "Redmi Note 14 4G 8/128 Ungu (1)",
+  "photos": 8
+ },
+ {
+  "id": 113,
+  "name": "Redmi Note 14 4G 8/128",
+  "color": "Mist Purple",
+  "folder": "Redmi Note 14 4G 8/128 Ungu (2)",
+  "photos": 8
+ },
+ {
+  "id": 114,
+  "name": "Redmi Note 14 Pro Plus 5G 8/256",
+  "color": "Midnight Black · 45wat",
+  "folder": "Redmi Note 14 Pro Plus 5G 8/256 Black",
+  "photos": 8
+ },
+ {
+  "id": 53,
+  "name": "Redmi Note 15 4G 8/128",
+  "color": "Black",
+  "folder": "Redmi Note 15 4G 8/128 Black",
+  "photos": 8
+ },
+ {
+  "id": 115,
+  "name": "Redmi Note 15 5G 8/256",
+  "color": "Glacier Blue",
+  "folder": "Redmi Note 15 5G 8/256 Blue",
+  "photos": 8
+ },
+ {
+  "id": 70,
+  "name": "Poco C81 Pro 4/128",
+  "color": "Black",
+  "folder": "Poco C81 Pro 4/128 Black (2)",
+  "photos": 7
+ },
+ {
+  "id": 144,
+  "name": "Poco C65 6/128",
+  "color": "Purple",
+  "folder": "Poco C65 6/128 Ungu",
+  "photos": 0
+ },
+ {
+  "id": 146,
+  "name": "Poco C75 8/256",
+  "color": "Black",
+  "folder": "Poco C75 8/256 Black",
+  "photos": 0
+ },
+ {
+  "id": 116,
+  "name": "Poco M7 8/256",
+  "color": "Blue",
+  "folder": "Poco M7 8/256 Blue",
+  "photos": 8
+ },
+ {
+  "id": 58,
+  "name": "Poco M7 Pro 5G 8/256",
+  "color": "Silver",
+  "folder": "Poco M7 Pro 5G 8/256 Silver",
+  "photos": 8
+ },
+ {
+  "id": 59,
+  "name": "Poco X7 5G 12/512",
+  "color": "Silver",
+  "folder": "Poco X7 12/512 Silver",
+  "photos": 8
+ },
+ {
+  "id": 61,
+  "name": "ZTE Blade A35 4/64",
+  "color": "Starry Black",
+  "folder": "ZTE Blade A35 4/64 Black",
+  "photos": 6
+ },
+ {
+  "id": 102,
+  "name": "ZTE Nubia Neo 3 5G 8/256",
+  "color": "Titanium Gold",
+  "folder": "ZTE Nubia Neo 3 5G 8/256 Yellow",
+  "photos": 6
+ }
+]
