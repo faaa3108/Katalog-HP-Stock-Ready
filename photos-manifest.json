@@ -137,14 +137,14 @@
   "name": "Tecno Camon 50 8/256",
   "color": "Nebula Titanium",
   "folder": "Tecno Camon 50 8/256 Silver",
-  "photos": 0
+  "photos": 8
  },
  {
   "id": 148,
   "name": "Tecno Camon 50 Pro 5G 8/256",
   "color": "Moonshadow Black",
   "folder": "Tecno Camon 50 Pro 5G 8/256 Black",
-  "photos": 0
+  "photos": 8
  },
  {
   "id": 106,
@@ -207,7 +207,7 @@
   "name": "Oppo A5i 4/64",
   "color": "Nebula Red",
   "folder": "Oppo A5i 4/64 Red",
-  "photos": 0
+  "photos": 6
  },
  {
   "id": 22,
@@ -249,7 +249,7 @@
   "name": "Oppo A7 Pro 5G 6/256",
   "color": "Biru Laut",
   "folder": "Oppo A7 Pro 5G 6/256 Blue",
-  "photos": 0
+  "photos": 6
  },
  {
   "id": 74,
@@ -396,7 +396,7 @@
   "name": "Vivo Y29 8/256",
   "color": "Cokelat Cendana",
   "folder": "Vivo Y29 8/256 Brown",
-  "photos": 0
+  "photos": 7
  },
  {
   "id": 43,
@@ -494,7 +494,7 @@
   "name": "Redmi Note 11 6/128",
   "color": "Graphite Gray",
   "folder": "Redmi Note 11 6/128 Black",
-  "photos": 0
+  "photos": 7
  },
  {
   "id": 111,
@@ -520,7 +520,7 @@
  {
   "id": 114,
   "name": "Redmi Note 14 Pro Plus 5G 8/256",
-  "color": "Midnight Black \u00b7 45wat",
+  "color": "Midnight Black · 45wat",
   "folder": "Redmi Note 14 Pro Plus 5G 8/256 Black",
   "photos": 8
  },
@@ -550,7 +550,7 @@
   "name": "Poco C65 6/128",
   "color": "Purple",
   "folder": "Poco C65 6/128 Ungu",
-  "photos": 0
+  "photos": 7
  },
  {
   "id": 146,
