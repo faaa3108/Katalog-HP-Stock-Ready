@@ -27,7 +27,6 @@
       try {
         if (/[?&]unit=\d+/.test(window.location.search) ||
             /^#detail-/.test(window.location.hash)) {
-          hydrateB64(sheet);
         document.documentElement.classList.add("detail-mode");
         }
       } catch (err) { /* abaikan */ }
@@ -1025,6 +1024,7 @@
         document.title = title(p) + " \u2014 Katalog HP Ready";
         document.getElementById("detail-topbar-title").textContent = title(p);
         window.scrollTo(0, 0);
+        hydrateB64(sheet);
         wireGallery(p);
         wireCloseLinks(document.querySelector(".detail-topbar"), p);
       }
