@@ -221,7 +221,7 @@
   "name": "Oppo A58 8/128",
   "color": "Glowing Black",
   "folder": "Oppo A58 8/128 Black",
-  "photos": 0
+  "photos": 6
  },
  {
   "id": 23,
@@ -520,7 +520,7 @@
  {
   "id": 114,
   "name": "Redmi Note 14 Pro Plus 5G 8/256",
-  "color": "Midnight Black · 45wat",
+  "color": "Midnight Black \u00b7 45wat",
   "folder": "Redmi Note 14 Pro Plus 5G 8/256 Black",
   "photos": 8
  },
@@ -593,5 +593,26 @@
   "color": "Titanium Gold",
   "folder": "ZTE Nubia Neo 3 5G 8/256 Yellow",
   "photos": 6
+ },
+ {
+  "id": 154,
+  "name": "Samsung A06 4/64",
+  "color": "Light Blue, lecet",
+  "folder": "Samsung A06 4/64 White Lecet HP Charger",
+  "photos": 7
+ },
+ {
+  "id": 152,
+  "name": "Infinix Note 30 8/256",
+  "color": "Interstellar Blue",
+  "folder": "Infinix Note 30 8/256 Blue",
+  "photos": 6
+ },
+ {
+  "id": 153,
+  "name": "Redmi Note 14 5G 8/256",
+  "color": "Coral Green",
+  "folder": "Redmi Note 14 5G 8/256 Hijau",
+  "photos": 4
  }
 ]
